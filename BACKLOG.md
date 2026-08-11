@@ -1,3 +1,12 @@
+<!--
+Critter Rally
+Author:  nobody174 (nobodylearn174@gmail.com)
+Repo:    https://github.com/nobody174/Critter-Rally
+Patreon: https://www.patreon.com/c/Nobody174
+License: All Rights Reserved
+"It's never too late to give up!"
+-->
+
 # Critter Rally — Open Backlog
 
 Open/unresolved items only — features to design, bugs to fix, ideas
@@ -207,3 +216,6 @@ both.
 *(Phase 2+ items are intentionally not itemized here yet — see the
 "Maybe Later" section in ROADMAP.md. They get moved into this file
 only once Phase 1 has shipped and a specific Phase 2 item is scoped.)*
+
+---
+*Built with assistance from __Claude Code__ by Anthropic.*

@@ -1,3 +1,12 @@
+<!--
+Critter Rally
+Author:  nobody174 (nobodylearn174@gmail.com)
+Repo:    https://github.com/nobody174/Critter-Rally
+Patreon: https://www.patreon.com/c/Nobody174
+License: All Rights Reserved
+"It's never too late to give up!"
+-->
+
 # Critter Rally — Working Instructions for Claude Code
 
 ## Role
@@ -198,3 +207,49 @@ Once a specific item is chosen from that plan, fall back to the normal
 rules above (design first, ask before touching shipped systems, etc.)
 for actually building it — planning mode is a lens on top of the
 existing rules, not a replacement for them.
+
+## Dev Support Folder
+
+Path: D:\Claude AI Projects\projects\Personal Dev Support Folder\
+Relevant sections for this project: 01-kickoff-planning (license
+guide), 06-reference-library (patterns, debugging), 07-templates-
+snippets (file header/footer template), 08-meta-ai-roles (role
+selection)
+Autonomy: follow this folder's own autonomy default (see its README)
+for any in-folder work.
+Write-back: if something reusable comes up while working here (a
+checklist, a fix that generalizes, a pattern that'd repeat elsewhere),
+write it into the support folder as it happens — don't wait to be
+asked. See the support folder README's "Build philosophy" section for
+what counts as reusable.
+Roles: auto-select the right role(s) from the task itself, using
+08-meta-ai-roles/ai-role-cheatsheet.md and
+ai-role-workflow-cheatsheet.md — don't wait to be told which hat to
+wear. State which hat you're wearing if it's not obvious, but don't
+ask permission to wear it. Multiple hats can apply to one task; wear
+them in sequence or name the tension explicitly rather than silently
+picking one and hiding a conflict. (Note: this project's own
+Hat 1/2/3 structure above already covers most day-to-day work —
+lean on the support folder's roles for anything those three hats
+don't cover, e.g. kickoff/license/checkpoint-style tasks.)
+
+**Divergence from the support folder's standing ROADMAP/BACKLOG
+convention:** the standing convention treats BACKLOG.md as *parked,
+not-currently-worked* items. This project's BACKLOG.md is instead an
+**active todo list** — everything not yet shipped, whether in
+progress this week or not yet started, plus bugs/findings — and
+ROADMAP.md holds unscoped future ideas/phases plus locked design
+decisions. This is a deliberate, confirmed choice (2026-08-11), not
+an oversight — do not "fix" BACKLOG.md/ROADMAP.md to match the
+support folder's generic template shape.
+
+**License:** All Rights Reserved (locked 2026-08-11, per the support
+folder's license-decision-guide.md solo-hobby-game default). See
+`LICENSE` at the repo root.
+
+**File header/footer:** adopted (2026-08-11) per
+07-templates-snippets/file-header-footer-template.md — applied to
+existing source/doc files and expected on new ones going forward
+(C# scripts, .md docs). Not applied to Unity-generated/config files
+(scene .unity, .meta, ProjectSettings, etc.) where it wouldn't
+parse or has no natural home.
