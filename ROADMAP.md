@@ -186,19 +186,33 @@ to prove the full pipeline end-to-end before committing to the rest
 of the roster:
 1. ~~AI-generated concept art for Fox~~ — done 2026-07-31, full
    8-species set exists at `Assets/Art/ConceptArt/<Species>/`.
-2. AI-assisted image-to-3D generation from Fox's locked concept art,
-   producing a starting mesh (not hand-sculpted).
+2. ~~AI-assisted image-to-3D generation~~ — done 2026-08-12 via
+   Meshy.ai (Model 5). **Real lesson learned:** the original
+   `Fox.png` concept art has 3 near-duplicate front-facing poses
+   composited into one image with logo/stat-box overlays — feeding
+   that directly to Meshy produced a flat extruded "card" of the
+   whole sheet, not a real character mesh. Fix: cropped a single
+   clean pose out to `Fox_single.png` (no logo, no UI overlay, one
+   subject only) and regenerated — that produced an actual volumetric
+   fox mesh. **This crop-to-single-subject step is now required
+   before running any other species' concept art through an
+   image-to-3D tool.** Output: `Assets/Art/ConceptArt/Fox/fox/*.fbx`
+   + texture maps (base color/metallic/normal/roughness). Quality
+   assessed as usable-but-rough by design — deliberately not
+   over-iterating on Meshy credits chasing a perfect result; revisit
+   polish only after the full pipeline (rig/animate/import) is proven.
 3. Blender cleanup/retopology on the generated mesh, rig + animate
    (run/jump/land/celebrate, Mecanim-compatible). This is the
    from-scratch-Blender-experience learning step, scoped down from
-   full sculpting to cleanup/rigging on an existing mesh.
+   full sculpting to cleanup/rigging on an existing mesh. **Current
+   step — not yet started.**
 4. Import into Unity, replace Fox's placeholder cube in `Main.unity`,
    wire animations to race results.
-4. Playtest checkpoint: does Fox actually running read well before
+5. Playtest checkpoint: does Fox actually running read well before
    investing in Frog/Mole/Squirrel/Hedgehog and UI art? If the
-   pipeline (AI concept art -> Blender -> Mecanim) proves too slow or
-   the results too inconsistent, revisit before scaling to the full
-   roster.
+   pipeline (AI concept art -> crop -> Meshy -> Blender -> Mecanim)
+   proves too slow or the results too inconsistent, revisit before
+   scaling to the full roster.
 Only after Fox is proven does UI/HUD art and the rest of the critter
 roster follow — deliberately sequenced this way so a pipeline problem
 is caught on one critter, not five.
